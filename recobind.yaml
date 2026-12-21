@@ -1,0 +1,22 @@
+# Inference architecture and input limits for the ANDD ReCoBind checkpoint.
+data:
+  pretrained_embedding_dim: 640
+  max_antigen_len: 512
+  max_antibody_len: 256
+  max_cdr_len: 128
+  max_structure_nodes: 512
+  structure_usage: entity_independent
+model:
+  sequence_encoder_type: pretrained_residue
+  pretrained_dim: 640
+  structure_encoder_type: egnn
+  cdr_encoder_type: antigen_cross
+  d_model: 256
+  n_heads: 8
+  seq_layers: 2
+  cross_layers: 2
+  graph_layers: 3
+  dropout: 0.15
+  num_experts: 3
+  factorized_compatibility: true
+  factorized_prediction_mode: residual
