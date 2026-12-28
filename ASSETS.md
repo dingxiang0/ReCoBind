@@ -23,23 +23,4 @@ The file contains model tensors and the public architecture configuration
 only. It is not yet hosted. This is a single checkpoint for direct prediction,
 not a bundle of the weights for all paper comparisons.
 
-## Proposed ANDD deposit
 
-If redistribution is permitted, deposit the prepared archive described in
-the quickstart. It retains row order, labels, CDRs, affinity fields and
-anchor metadata. It uses one normalized full table for unseen antigen and
-unseen antibody, plus a matching subset for both unseen. It contains the
-training protocol splits, not the restricted common cohort used for the
-external-baseline comparison. ESM-2 feature caches are generated locally.
-Before deposit, add the upstream source citation and the confirmed terms.
-
-Suggested release: archive the matching GitHub release source on Zenodo, with
-the reference checkpoint and training/benchmark bundles as separate downloads.
-The AVIDa-hIL6 benchmark bundle does not include the benchmark-specific
-trainer; the public training quickstart above applies to ANDD. State which
-license applies to each asset. Put the record DOI, asset filename, SHA-256 checksum, and applicable
-terms here once confirmed. Data and model files may have different terms;
-verify redistribution before sharing, including derived records and
-checkpoints. If sharing is not permitted, identify the source and the process
-needed to obtain the asset. Neither this document nor example labels confer
-redistribution rights.
