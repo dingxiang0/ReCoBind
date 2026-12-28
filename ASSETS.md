@@ -17,10 +17,6 @@ to Git history.
 | ESM-2 150M | [Upstream ESM](https://github.com/facebookresearch/esm) | Download the model file and companion contact-regression file from the original distributor |
 
 The reference checkpoint candidate is the ANDD antigen-unseen joint model.
-Its proposed release file `recobind.pt` has SHA-256
-`ed15ad8c18824f763306b722851665c50fd91fa71ed8724fe075d2918a91e59d`.
-The file contains model tensors and the public architecture configuration
-only. It is not yet hosted. This is a single checkpoint for direct prediction,
-not a bundle of the weights for all paper comparisons.
+
 
 
