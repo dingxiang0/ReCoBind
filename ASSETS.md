@@ -5,9 +5,7 @@ separately distributed data or checkpoints. The original ANDD deposit
 ([DOI 10.5281/zenodo.18151718](https://doi.org/10.5281/zenodo.18151718)) is
 released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-This repository includes only synthetic CSV examples. Do not add benchmark
-datasets, feature caches, checkpoints, or per-sample benchmark predictions
-to Git history.
+
 
 | Asset | Download record | Notes |
 |---|---|---|
